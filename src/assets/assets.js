@@ -3,7 +3,6 @@ import arrow_icon from "./arrow_icon.svg";
 import group_profile from "./group_profile.png";
 import bgImage1 from "./bgImage1.png";
 import bgImage2 from "./bgImage2.png";
-import hero_img from "./hero_img.png";
 import ads_icon from "./ads_icon.svg";
 import content_icon from "./content_icon.svg";
 import marketing_icon from "./marketing_icon.svg";
@@ -20,8 +19,6 @@ import twitter_icon from "./twitter_icon.svg";
 import instagram_icon from "./instagram_icon.svg";
 import linkedin_icon from "./linkedin_icon.svg";
 import logo_dark from "./logo_dark.svg";
-import airbnb_logo from "./airbnb_logo.svg";
-import google_logo from "./google_logo.svg";
 import menu_icon_dark from "./menu_icon_dark.svg";
 import sun_icon from "./sun_icon.svg";
 import moon_icon from "./moon_icon.svg";
@@ -59,7 +56,6 @@ const assets = {
   group_profile,
   bgImage1,
   bgImage2,
-  hero_img,
   ads_icon,
   content_icon,
   marketing_icon,
